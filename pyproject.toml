@@ -1,0 +1,23 @@
+[project]
+name = "inspector-tarifas"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "hiram-services", email = "hiram.sistemas@services-ing.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "camelot-py>=2.2.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pdfplumber>=0.11.11",
+    "pymupdf>=2.2",
+]
+
+[project.scripts]
+inspector-tarifas = "inspector_tarifas:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
+
